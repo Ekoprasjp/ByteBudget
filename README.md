@@ -1,16 +1,34 @@
 # bytebudget
 
-A new Flutter project.
+Personal finance app built with Flutter.
 
-## Getting Started
+## Local setup
 
-This project is a starting point for a Flutter application.
+1. Install dependencies:
+```bash
+flutter pub get
+```
 
-A few resources to get you started if this is your first Flutter project:
+2. Configure Firebase for your own project:
+- Android: create `android/app/google-services.json` from Firebase Console.
+- iOS: create `ios/Runner/GoogleService-Info.plist` from Firebase Console.
+- FlutterFire options: run:
+```bash
+flutterfire configure
+```
+This generates `lib/firebase_options.dart` locally.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+3. Files in this repo that are examples only:
+- `android/app/google-services.json.example`
+- `ios/Runner/GoogleService-Info.plist.example`
+- `lib/firebase_options.dart.example`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+4. Security note:
+- Real credential files are ignored by git and must not be committed.
+- If credentials were ever committed before, rotate/revoke keys first.
+
+## Run
+
+```bash
+flutter run
+```
