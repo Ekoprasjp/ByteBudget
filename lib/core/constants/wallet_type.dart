@@ -1,0 +1,1 @@
+enum WalletType { cash, card, digitalWallet, other }
